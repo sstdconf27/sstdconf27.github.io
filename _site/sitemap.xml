@@ -1,60 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sstdconf27.github.io/</loc>
+    <loc>http://localhost:4000/</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/accommodation.html</loc>
+    <loc>http://localhost:4000/accommodation.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/attend.html</loc>
+    <loc>http://localhost:4000/attend.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/attractions.html</loc>
+    <loc>http://localhost:4000/attractions.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/awards.html</loc>
+    <loc>http://localhost:4000/awards.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/callThesis.html</loc>
+    <loc>http://localhost:4000/callThesis.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/callTutorials.html</loc>
+    <loc>http://localhost:4000/callTutorials.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/calls.html</loc>
+    <loc>http://localhost:4000/calls.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/keynotes.html</loc>
+    <loc>http://localhost:4000/keynotes.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/officers.html</loc>
+    <loc>http://localhost:4000/officers.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/panel.html</loc>
+    <loc>http://localhost:4000/panel.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/papers.html</loc>
+    <loc>http://localhost:4000/papers.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/program.html</loc>
+    <loc>http://localhost:4000/program.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/program_full_detail.html</loc>
+    <loc>http://localhost:4000/program_full_detail.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/registration.html</loc>
+    <loc>http://localhost:4000/registration.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/travel.html</loc>
+    <loc>http://localhost:4000/travel.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/tutorials.html</loc>
+    <loc>http://localhost:4000/tutorials.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/venue.html</loc>
+    <loc>http://localhost:4000/venue.html</loc>
   </url>
   <url>
-    <loc>https://sstdconf27.github.io/visa.html</loc>
+    <loc>http://localhost:4000/visa.html</loc>
   </url>
 </urlset>

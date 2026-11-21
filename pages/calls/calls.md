@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Call for Research / Demo / Industry / Vision Track Papers
+title: "Call for Papers: Research, Demo, Industry / Application, and Vision Tracks"
 menu: calls
 permalink: /calls.html
 ---
@@ -63,9 +63,9 @@ systems, developed or under development. The selection criteria include the
 novelty, the technical advances and challenges, and the overall practical
 attractiveness of the demonstrated system.
 
-### Industry Track
+### Industry / Application Track
 
-Authors are invited to submit **industry papers** that highlight practical
+Authors are invited to submit **industry / application papers** that highlight practical
 applications, address real-world challenges, share original insights, and
 demonstrate the successful translation of research into impactful solutions
 for businesses and organizations.
@@ -294,6 +294,9 @@ Award."**
 
 ## Submission Instructions
 
+**Submission site:**
+[https://cmt3.research.microsoft.com/SSTD2027](https://cmt3.research.microsoft.com/SSTD2027)
+
 Submissions should be formatted using the double-column
 [ACM SIG Conference Proceedings template](http://www.acm.org/publications/proceedings-template).
 
@@ -309,12 +312,13 @@ publications.
 | Track | Page Limit |
 |-------|------------|
 | Regular Research Papers | 10 pages (excluding references) |
-| Industry Papers | 10 pages (excluding references) |
+| Industry / Application Papers | 10 pages (excluding references) |
 | Short Research Papers | 4 pages (excluding references) |
 | Demo Papers | 4 pages (excluding references) |
 | Vision Papers | 4 pages (excluding references) |
 
-Papers should be submitted via the CMT submission system (link TBD) to the
+Papers should be submitted via the
+[CMT submission system](https://cmt3.research.microsoft.com/SSTD2027) to the
 appropriate track and round. The review process is single-blind: reviewers are
 not identified, while author names are listed in the submission.
 
