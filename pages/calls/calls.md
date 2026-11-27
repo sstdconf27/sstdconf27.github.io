@@ -99,7 +99,7 @@ submit to Round 1 or Round 2, or both, subject to the conditions below.
 
 ### Round 1 — Early Submissions (Only Research Track)
 
-- **Submission deadline: December 6, 2026 (AoE)**
+- **Submission deadline:** <s>December 6, 2026 (AoE)</s><br />**December 19, 2026 (AoE)**
 - Papers accepted in Round 1 will be considered for inclusion in the SSTD 2027
   proceedings and will have the opportunity to be revised before the
   camera-ready deadline.
@@ -272,8 +272,8 @@ context of spatial, temporal, and spatio-temporal data.
 
 | Milestone | Date |
 |-----------|------|
-| Round 1 — Abstract submission | <s>November 29, 2026 (AoE)</s><br />December 19, 2026 (AoE) |
-| Round 1 — Paper submission deadline | December 6, 2026 (AoE) |
+| Round 1 — Abstract submission | <s>November 29, 2026 (AoE)</s><br />December 13, 2026 (AoE) |
+| Round 1 — Paper submission deadline | <s>December 6, 2026 (AoE)</s><br />December 19, 2026 (AoE) |
 | Round 1 — Notification | January 2027 (TBD) |
 | Round 2 — Abstract submission | April 4, 2027 (AoE) |
 | Round 2 — Paper submission deadline | April 11, 2027 (AoE) |

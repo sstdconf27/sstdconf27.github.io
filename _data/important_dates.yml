@@ -17,11 +17,12 @@
 # =============================================================================
 
 - label: "Round 1 — Abstract submission"
-  date: "December 19, 2026"
+  date: "December 13, 2026"
   old_date: "November 29, 2026"
 
 - label: "Round 1 — Paper submission deadline"
-  date: "December 6, 2026"
+  date: "December 19, 2026"
+  old_date: "December 6, 2026"
 
 - label: "Round 1 — Notification"
   date: "January 2027 (TBD)"
