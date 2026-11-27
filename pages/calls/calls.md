@@ -272,7 +272,7 @@ context of spatial, temporal, and spatio-temporal data.
 
 | Milestone | Date |
 |-----------|------|
-| Round 1 — Abstract submission | November 29, 2026 (AoE) |
+| Round 1 — Abstract submission | <s>November 29, 2026 (AoE)</s><br />December 19, 2026 (AoE) |
 | Round 1 — Paper submission deadline | December 6, 2026 (AoE) |
 | Round 1 — Notification | January 2027 (TBD) |
 | Round 2 — Abstract submission | April 4, 2027 (AoE) |
